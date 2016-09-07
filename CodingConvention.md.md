@@ -1,5 +1,3 @@
-#summary Coding conventions
-
 ### Conventions
 
 _*When in Rome, do as the Romans do*_
