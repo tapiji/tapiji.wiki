@@ -1,5 +1,5 @@
-#summary A quick guide to getting started with TapiJI Tools.
-#labels Featured,Phase-Deploy
+summary A quick guide to getting started with TapiJI Tools.
+labels Featured,Phase-Deploy
 
 <wiki:toc max_depth="3" />
 
