@@ -8,5 +8,5 @@ Using Tapiji
 
 Developing Tapiji
 
-* Building
+* [Building](Building.md)
 * Contributing
