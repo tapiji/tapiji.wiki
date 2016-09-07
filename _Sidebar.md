@@ -9,4 +9,5 @@ Using Tapiji
 Developing Tapiji
 
 * [Building](Building.md)
+* [Coding Convention](CodingConvention.md)
 * Contributing
