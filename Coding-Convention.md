@@ -13,4 +13,4 @@ The Eclipse Foundation describes a strict set of rules that should ensure a high
  * [http://wiki.eclipse.org/Naming_Conventions Name Conventions]
  * [http://wiki.eclipse.org/Coding_Conventions Coding Conventions]
  * [http://wiki.eclipse.org/User_Interface_Guidelines User Interface Guidlines]
- * [http://wiki.eclipse.org/Javadoc JavaDoc]
+ * [http://wiki.eclipse.org/Javadoc]
