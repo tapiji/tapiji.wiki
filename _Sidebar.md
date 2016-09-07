@@ -2,7 +2,7 @@ Using Tapiji
 
 * Editor
  * Tapiji Tools
- * Tapiji Translator
+ * [Tapiji Translator](TapijiTranslator.md)
  * RAP
 * FAQs
 
