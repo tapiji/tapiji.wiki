@@ -1,7 +1,7 @@
 Using Tapiji
 
 * Editor
- * Tapiji Tools
+ * [Tapiji Tools](TapijiTools.md)
  * [Tapiji Translator](TapijiTranslator.md)
  * RAP
 * FAQs
