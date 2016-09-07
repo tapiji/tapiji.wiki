@@ -3,7 +3,7 @@ Using Tapiji
 * Tapiji Plugins
  * [Tapiji Tools](TapijiTools.md)
  * [Tapiji Translator](TapijiTranslator.md)
- * [Tapiji Browser Translator](TapijiBrowserTranslator.md)
+ * [Tapiji Translator Browser](TapijiBrowserTranslator.md)
 * FAQs
 
 Developing Tapiji
