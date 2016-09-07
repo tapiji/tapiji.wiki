@@ -1,6 +1,6 @@
 Using Tapiji
 
-* Editor
+* Plugins
  * [Tapiji Tools](TapijiTools.md)
  * [Tapiji Translator](TapijiTranslator.md)
  * RAP
