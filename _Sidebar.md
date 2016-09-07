@@ -1,8 +1,8 @@
 Using Tapiji
 
 * Editor
- * Eclipse
- * RCP
+ * Tapiji Tools
+ * Tapiji Translator
  * RAP
 * FAQs
 
